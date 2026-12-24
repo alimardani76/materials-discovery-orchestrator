@@ -1,0 +1,8 @@
+{
+  "name": "Materials Discovery Orchestrator",
+  "description": "Falsification-driven scientific orchestration pilot with interchangeable evidence providers and Ni-Fe OER physics simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
